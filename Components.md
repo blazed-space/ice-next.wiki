@@ -44,8 +44,8 @@ All interfaces, enums, and local supporting data is placed in a "data.ts" file.
    );
   }
   ``` 
- * data.tsx
-```tsx
+ * data.ts
+```ts
 export interface IBurger{
   active: boolean
 }
