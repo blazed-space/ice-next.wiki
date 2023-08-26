@@ -8,15 +8,47 @@ All interfaces, enums, and local supporting data is placed in a "data.ts" file.
  * index.tsx
    ```tsx
     "use client"
-    import { Logo } from './logo';
+    import Logo from './logo';
+    import Burger from './burger';
     export default function Header(){
+      let isActive = false;
       return (
-       <Logo />
-       <nav>
-         ...
-       </nav>
+       <div>
+        <Logo />
+        <nav>
+          ...
+        </nav>
+        <Burger active={isActive} />
+       </div>
       );
     }
    ```
+ * logo.tsx
+ ```tsx
+  export default function Logo(){
+   return (
+    <a>
+     ...
+    </a>
+   );
+  }
+  ``` 
+ * burger.tsx
+ ```tsx
+  import { IBurger } from './data';
+  export default function Burger(props: IBurger){
+   return (
+    <a>
+     ...
+    </a>
+   );
+  }
+  ``` 
+ * data.tsx
+```tsx
+export interface IBurger{
+  active: boolean
+}
+```
 
 
